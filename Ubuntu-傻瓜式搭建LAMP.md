@@ -1,8 +1,6 @@
-#Ubuntu下搭建LAMP服务器  
-> 来源http://changxu.wang/blog/2014/09/24/ubuntu-server/
-
 ###本文讲述如何在Ubuntu下搭建LAMP服务器的大体流程
 LAMP = Linux + Apache + MySQL + PHP
+> 来源http://changxu.wang/blog/2014/09/24/ubuntu-server/
 
 1. 安装Apache2
 搭建LAMP服务器第一步是安装Apache2，在Ubuntu下简单到只需如下一行命令：
@@ -19,12 +17,14 @@ LAMP = Linux + Apache + MySQL + PHP
 `$ sudo apt-get install mysql-server mysql-client php5-mysql`
 注意：安装过程中的root账户密码你可以随便填，反正第一次用这个密码你一定无法登陆， 下面我们将叙述如何解决该问题 （我没有出现这个问题，原因是我的mysql是手动配置LAMP文档里面的方法）
 
-#安装完之后后续的链接和确认
+###安装完之后后续的链接和确认
+####确定安装了phpmyadmin （可以不装）
 > 源文件http://changxu.wang/blog/2014/09/24/ubuntu-server/   原版英文版http://tuxtweaks.com/2012/04/installing-lamp-on-ubuntu-12-04-precise-pangolin/
 
-1. 访问http://localhost/phpmyadmin/ 用户名root 密码123
+1. 访问http://localhost/phpmyadmin/ 用户名root 密码123   
 
-###测试php
+
+####测试php安装情况
 > 来源http://tech.sina.com.cn/s/2012-04-05/12586913688_2.shtml
 
 1. 在server上找到根目录加进去文件。 默认网站的文件根目录是在/var/www下中  比如我的目录为/var/www/html
@@ -34,4 +34,3 @@ LAMP = Linux + Apache + MySQL + PHP
 `phpinfo();`
 `?>`
 1. 此时访问localhost/info.php可以看到php的信息模块 里面应该有mysql
-
