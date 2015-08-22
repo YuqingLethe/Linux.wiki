@@ -18,14 +18,17 @@ mysql退出用\q
 二、安装apache2： 
 
 1、官网下载http://httpd.apache.org/download.cgi，Unix Source: httpd-2.2.24.tar.gz，我下的是2.2.24版本的tar.gz，然后解压tar.gz
-* 解压命令 tar zxvf  httpd-2.2.24.tar.gz
+* 解压命令 tar zxvf  httpd-2.2.24.tar.gz（*.tar.gz是Linux下常见的归档格式，用tar命令来解压，zxf是参数，z表示解压gz文件，x表示解压，f表示后面跟文件名。有些归档文件是以.tar.bz2结尾的，对于这种文件应该使用`tar xjf`解压。有些归档文件以.tar.xz结尾，应该使用`tar xJf`解压。不同的后缀代表不同的压缩算法。解压后，我们就可以为编译做准备：）
 * 目标：把解压出来的文件移动到/usr/src/apache2
-     移动文件命令：sudo mv -r httpd-2.2.24 /usr/src/apache2  
+     移动文件命令：sudo mv -r httpd-2.2.24 /usr/src/apache2(error)  
 * 如果没有apache2文件无法移动的话 手动创建一个sudo mkdir /usr/src/apache2 由于修改/usr/下的文件需要root权限，所以需要加上sodu命令，加输入密码。
-* 原语句参数应该为-t而非-r    -t  ： --target-directory=DIRECTORY move all SOURCE arguments into DIRECTORY，即指定mv的目标目录，该选项适用于移动多个源文件到一个目录的情况，此时目标目录在前，源文件在后。
+* (error)原语句参数应该为cp -rf而非mv   
 
 > 期间出现了sudo unable to resolve host  对应方法如下[Solution of Unable to resolve host](http://blog.csdn.net/ichuzhen/article/details/8241847)
 > 具体为：在/etc/hostname里面查看真正的name，然后修改/etc/hosts里面的name 一般在第二行
+> 打开文件用vi
+> 进入编辑状态按 i = insert  跳出编辑状态用Esc
+> 非编辑状态 ：q为退出     ：x为保存退出    ：q！为不保存退出
 
 2、进入/usr/src/apache2/httpd-2.2.24，并且编译安装
       cd /usr/src/apache2/httpd-2.2.24
