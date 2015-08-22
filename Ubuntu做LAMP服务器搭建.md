@@ -18,11 +18,9 @@ mysql退出用\q
 二、安装apache2： 
 
 1、官网下载http://httpd.apache.org/download.cgi，Unix Source: httpd-2.2.24.tar.gz，我下的是2.2.24版本的tar.gz，然后解压tar.gz
-
-
-      解压命令 tar zxvf  httpd-2.2.24.tar.gz
-      目标：把解压出来的文件移动到/usr/src/apache2
-      移动文件命令：sudo mv -r httpd-2.2.24 /usr/src/apache2  
+* 解压命令 tar zxvf  httpd-2.2.24.tar.gz
+* 目标：把解压出来的文件移动到/usr/src/apache2
+     移动文件命令：sudo mv -r httpd-2.2.24 /usr/src/apache2  
 
 #如果没有apache2文件无法移动的话 手动创建一个sudo mkdir /usr/src/apache2 由于修改/usr/下的文件需要root权限，所以需要加上sodu命令，加输入密码。
 > 期间出现了sudo unable to resolve host  对应方法如下[Solution of Unable to resolve host](http://blog.csdn.net/ichuzhen/article/details/8241847)
