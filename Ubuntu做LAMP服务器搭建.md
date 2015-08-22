@@ -21,13 +21,11 @@ mysql退出用\q
 * 解压命令 tar zxvf  httpd-2.2.24.tar.gz
 * 目标：把解压出来的文件移动到/usr/src/apache2
      移动文件命令：sudo mv -r httpd-2.2.24 /usr/src/apache2  
+* 如果没有apache2文件无法移动的话 手动创建一个sudo mkdir /usr/src/apache2 由于修改/usr/下的文件需要root权限，所以需要加上sodu命令，加输入密码。
+* 原语句参数应该为-t而非-r    -t  ： --target-directory=DIRECTORY move all SOURCE arguments into DIRECTORY，即指定mv的目标目录，该选项适用于移动多个源文件到一个目录的情况，此时目标目录在前，源文件在后。
 
-#如果没有apache2文件无法移动的话 手动创建一个sudo mkdir /usr/src/apache2 由于修改/usr/下的文件需要root权限，所以需要加上sodu命令，加输入密码。
 > 期间出现了sudo unable to resolve host  对应方法如下[Solution of Unable to resolve host](http://blog.csdn.net/ichuzhen/article/details/8241847)
 > 具体为：在/etc/hostname里面查看真正的name，然后修改/etc/hosts里面的name 一般在第二行
-
-
-      #原语句参数应该为-t而非-r    -t  ： --target-directory=DIRECTORY move all SOURCE arguments into DIRECTORY，即指定mv的目标目录，该选项适用于移动多个源文件到一个目录的情况，此时目标目录在前，源文件在后。
 
 2、进入/usr/src/apache2/httpd-2.2.24，并且编译安装
       cd /usr/src/apache2/httpd-2.2.24
