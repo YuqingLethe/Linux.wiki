@@ -32,7 +32,8 @@ mysql退出用\q
 
 2、进入/usr/src/apache2/httpd-2.2.24，并且编译安装
       cd /usr/src/apache2/httpd-2.2.24
-      ./configure -prefix=/usr/local/apache  -enable-module=so  -enable-rewrite=shared -enable-authn-dbm
+      ./configure -prefix=/usr/local/apache  -enable-module=so  -enable-rewrite=shared -enable-authn-dbm    
+configure的作用是检查系统架构、基础软件、系统库等，如果现有系统的软件不满足安装该软件的依赖关系，configure会报错。configure还可以提供参数启用或关闭软件的功能，可使用的参数可以通过`configure --help`查看。比如说，我们想把软件安装到指定目录可以使用`configure --prefix`参数。configure配置完成的下一步是编译  
                                 
       编译完成没错之后
       输入make命令，完成后输入：make install开始安装。
