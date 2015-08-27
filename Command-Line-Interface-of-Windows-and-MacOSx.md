@@ -74,3 +74,9 @@ When a program requests input from StdIn, this information is gathered from the 
 
 #####System Path
 To see the system path, echo $PATH
+
+
+
+
+###
+###For commands in programming, see http://www.cs.princeton.edu/courses/archive/fall14/cos126/cmdline.html
